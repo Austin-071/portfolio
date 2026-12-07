@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Hi! My name is Austin, and I am currently a student studying Civil Engineering. I enjoy working on modeling and are working on a bridge design for personal interest. I am looking to join a research group and a group to work on things with. 
