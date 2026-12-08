@@ -27,7 +27,7 @@ The system is a conventional vapor-compression refrigeration cycle consisting of
 
 ## Calculations
 
-<iframe src="{{ '/assets/2210-Portfolio-Project.pdf' | relative_url }}" width="100%" height="900px"></iframe>
+<iframe src="{{ '/assets/2210-Portfolio-Project.pdf' | relative_url }}#view=FitH" width="100%" height="1000px"></iframe>
 
 [Download the full calculations (PDF)]({{ '/assets/2210-Portfolio-Project.pdf' | relative_url }})
 
