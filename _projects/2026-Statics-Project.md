@@ -26,3 +26,8 @@ The design must also be:
 - Rigid
 - Constructed from straight members connected by idealized pin joints
 - Symmetrical about the centerline of the bridge
+
+## Loading Conditions
+- The bridge carries a uniformly distributed pedestrian load of 30 kN total
+- The loading must be transferred symmetrically to the two longitudinal trusses
+- Include the self-weight of the truss members in your final design verification
