@@ -31,3 +31,9 @@ The design must also be:
 - The bridge carries a uniformly distributed pedestrian load of 30 kN total
 - The loading must be transferred symmetrically to the two longitudinal trusses
 - Include the self-weight of the truss members in the final design verification
+
+## Initial Sketches
+![Initial sketch]({{ "/assets/images/initial-sketch.jpg" | relative_url }})
+
+## Truss Configurations
+I chose a Warren truss, where it has six 2m panels for a 12m span and is 2m tall. There is a pin at the left support and a roller at the right. The truss is rigid and statically indeterminate. I chose the Warren because it requires fewer parts and lower fabrication costs.
