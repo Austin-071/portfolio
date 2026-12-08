@@ -6,7 +6,7 @@ technologies:
   - Thermodynamics
   - Refrigerant property tables
 featured: false  
-image: /assets/images/spaceship-design.jpg [add picture}
+image: /assets/images/ts-diagram.jpg
 imagealt: T-s diagram of the R-1234yf compression cycle
 ---
 
@@ -15,6 +15,7 @@ This project is from MAE 2210 at Cornell. I found new operating conditions for a
 
 ## Assumptions 
 The system is a conventional vapor-compression refrigeration cycle consisting of a compressor, condenser, expansion valve, and evaporator.
+
 |Parameter | Specified value|
 |Evaporator cooling capacity, Q˙e | 6.50 kW|
 |Evaporator saturation temperature, Te | 5◦C|
