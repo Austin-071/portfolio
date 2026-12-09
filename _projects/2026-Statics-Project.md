@@ -38,3 +38,7 @@ The design must also be:
 ## Truss Configurations
 I chose a Warren truss, where it has six 2m panels for a 12m span and is 2m tall. There is a pin at the left support and a roller at the right. The truss is rigid and statically indeterminate. I chose the Warren because it requires fewer parts and lower fabrication costs.
 
+## Data and Final Design
+The full analysis, calculations and final design drawing are in the report below.
+
+[View the full report (PDF)]({{ "/assets/2020-Portfolio-Project.pdf" | relative_url }})
