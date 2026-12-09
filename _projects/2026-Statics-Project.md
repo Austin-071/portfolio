@@ -41,4 +41,4 @@ I chose a Warren truss, where it has six 2m panels for a 12m span and is 2m tall
 ## Data and Final Design
 The full analysis, calculations and final design drawing are in the report below.
 
-[View the full report (PDF)]({{ "/assets/2020-Portfolio-Project.pdf" | relative_url }})
+<iframe src="{{ "/assets/2020-Portfolio-Project.pdf" | relative_url }}" width="100%" height="800px" style="border:none;"></iframe>
