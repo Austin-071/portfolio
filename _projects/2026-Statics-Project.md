@@ -6,7 +6,7 @@ technologies:
   - Statics
   - Truss analysis
 featured: false  
-image: /assets/images/initial-sketch.jpg
+image: /assets/images/initial-sketch2.jpg
 imagealt: Initial sketch of the Warren Truss Bridge
 ---
 
